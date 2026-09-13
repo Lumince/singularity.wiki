@@ -1,5 +1,3 @@
-# Recommended
-
 [Magisk Overlayfs](https://github.com/agreenbhm/magic_overlayfs/releases)\
 [Vector](https://github.com/JingMatrix/Vector/releases) (I recommend stable v2.2)\
 [Quest Pro Display Overclock](https://github.com/CreoleVR/quest-pro-display-overclock/releases)\
