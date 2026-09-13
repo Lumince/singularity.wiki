@@ -26,7 +26,7 @@ Please make sure that the apk is named `StartupSoundOverlay.apk` (The repo has t
 
 ```
   oculuslogo.zip\
-  ├── <anything>.glb          (required)\
+  ├── oculus-logo.glb          (required)\
   ├── bootanimation.txt        (required)\
   └── StartupSoundOverlay.apk  (optional)\
 ```
