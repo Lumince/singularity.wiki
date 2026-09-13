@@ -1,4 +1,3 @@
-# Credit:
 * Lumince (Singularity Dev)
 * Beom (Pancake Dev)
 * Darknight (Pancake Dev)
