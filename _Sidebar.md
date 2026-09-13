@@ -1,4 +1,4 @@
-[Install Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)\
+[Install & Setup Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)\
 [Features](https://github.com/Lumince/singularity/wiki/Features)\
 [Magisk Modules](https://github.com/Lumince/singularity/wiki/Magisk-Modules)\
 [Vector Modules](https://github.com/Lumince/singularity/wiki/Vector-Modules)\
