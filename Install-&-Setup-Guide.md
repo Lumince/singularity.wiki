@@ -12,3 +12,15 @@
 5. Once you gain root, it will soft reboot. Don't try to root again.
 6. Check If an app called Singularity-Magisk is in Unknown Sources
 7. If it is, open it and it should grant Singularity root (Close and Open Singularity again for this to update)
+
+## Quest 1 Setup
+1. Follow the install guide above
+2. Start adb as root with ```adb root``` \
+(If you don't have adb root active, boot to your bootloader and run the following commands) \
+```fastboot oem set-appended-cmdline androidboot.adb.rootable=1``` \
+```fastboot oem set-enable-adb-on-retail 1```
+3. In your root shell, run this command \
+```adb shell sh /storage/emulated/0/Android/data/com.lumi.singularity/files/start_root_helper.sh```
+4. If Singularity hasn't opened yet, open it and press `Check` to give the app root access
+5. Press `Patch boot.img` and wait (it will auto flash and reboot)
+6. Open Singularity-Magisk and grant Singularity root access <3
