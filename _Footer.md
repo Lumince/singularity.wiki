@@ -1,0 +1,3 @@
+I take no responsibility with what you do with your headset. Anything you do with root is not my concern or my own actions. Don't flash directly to partitions or mess with things you don't understand period. If you have to ask yourself "what is root?", you should probably do your own research before rooting your headset.
+
+This is meant too help people use their headsets how they please without Meta breathing down their neck watching them constantly and restricting what they can and can't do with their hardware.
