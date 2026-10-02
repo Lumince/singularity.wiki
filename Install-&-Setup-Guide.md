@@ -1,3 +1,7 @@
+# Prerequisites
+- Quest 2/3/3s/Pro headset running firmware 2.1 - [Pre Sep 24th build of 2.7 ](https://github.com/Lumince/singularity#confirmed-latest-builds)
+- ADB Enabled (Optional)
+
 ## Install ADB
 ### Windows 10/11 (WinGet)
   1. In the Windows Terminal app run: `winget install -e --id Google.PlatformTools`
