@@ -1,19 +1,36 @@
-## Install
+## Install ADB
+### Windows 10/11 (WinGet)
+  1. In the Windows Terminal app run: `winget install -e --id Google.PlatformTools`
+  2. Close and re-open your terminal window you should now have adb.
+### Linux (Ubuntu/Debian)
+  1. In the terminal run: `sudo apt install android-tools-adb`
+  2. Close and re-open your terminal window you should now have adb.
+### MacOS (brew)
+  1. Follow https://brew.sh/ to install brew.
+  2. In a terminal run: `brew install android-platform-tools`
+
+## Installation (Quest Only Method)
+Note: This is riskier because we are granting the quest internet access before updates have been blocked
+1. In the quest web browser download the latest APK from [releases](https://github.com/Lumince/singularity/releases)
+2. IMMEDIATELY disconnect from wifi and forget the network.
+3. In the Quest file explorer find the downloaded apk, hit the three dots > Open With > Package Installer
+4. Follow the prompts to allow from unknown sources.
+
+## Install (ADB Method)
 1. Download the latest release [here](https://github.com/Lumince/singularity/releases)
-2. Download [Platform-Tools](https://developer.android.com/tools/releases/platform-tools) and set that up
+2. Connect your Quest to your computer with ADB enabled.
 3. Install Singularity with the following command ```adb install -g Singularity.apk```
 
 
 ## Setup
 1. Open the app (Do NOT enable `Root on Boot` for your first root)
 2. Setup Wireless ADB (Follow the guide that pops up)
-3. Toggle on the Overclock and set it to 4 if you want the exploit to run faster
-4. Press Root Now (If it stops and Root Now is no longer greyed out, press it again)
-5. Once you gain root, it will soft reboot. Don't try to root again.
-6. Check If an app called Singularity-Magisk is in Unknown Sources
-7. If it is, open it and it should grant Singularity root (Close and Open Singularity again for this to update)
+3. Press Root Now (If it stops and Root Now is no longer greyed out, press it again)
+4. Once you gain root, it will soft reboot. Don't try to root again.
+5. Check If an app called Singularity-Magisk is in Unknown Sources
+6. If it is, open it and it should grant Singularity root (Close and Open Singularity again for this to update)
 
-## Quest 1 Setup
+## Quest 1 Setup (Deprecated?)
 1. Follow the install guide above
 2. Start adb as root with ```adb root``` \
 (If you don't have adb root active, boot to your bootloader and run the following commands) \
