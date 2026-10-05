@@ -6,7 +6,7 @@
 (You can get updates from a site. You can ask for that link in FreeXR)
 
 # Updates failing?
-If you're headset is on v60 or below, you need to follow a few steps. \
+If you're headset is on v60 or below **(Or Open Box)**, you need to follow a few steps. \
 1. If your headset is below v60 (Quest 2), please unlock the bootloader before proceeding. https://quest1-unlock.skystate.ch
 2. There is a certain path you need to take to safely update your headset. If you are below v60, start by sideloading v60
 3. Then sideload v64, v72, and then v74. **This is to make sure you don't get stuck on a half failed update.** \
