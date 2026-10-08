@@ -34,6 +34,6 @@ There are many ways you can do this. Either:
 5. Take your token and paste it into the `Oculus AccessToken` and `Meta AccessToken`
 6. Take your userID and paste it into the 2 userID sections
 7. Press `Set Combined Token` and then Press `Skip NUX`
-8. After this, you will want to keep the internet disconnected and follow the [Install-&-Setup-Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)
+8. After this, you will want to keep internet access blocked and follow the [Install-&-Setup-Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)
 
 Info pulled from Discord, [FreeXR Github](https://github.com/FreeXR/freexr-guides), and my brain.
