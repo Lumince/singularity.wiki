@@ -12,6 +12,7 @@ If you're headset is on v60 or below **(Or Open Box)**, you need to follow a few
 3. Then sideload v64, v72, and then v74. **This is to make sure you don't get stuck on a half failed update.** \
 4. From there you can sideload whatever new firmware you want. \
 (You can get update zips from a site. You can ask for that link in FreeXR)
+5. From here, you will want to setup [Private Quest](https://github.com/Lumince/singularity/wiki/Private-Quest)
 
 # Downgrading
 **You can't downgrade. If you attempt to, nothing happens.** \
