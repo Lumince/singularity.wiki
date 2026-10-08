@@ -1,6 +1,7 @@
 # Prerequisites
 - Quest 2/3/3s/Pro headset running firmware 2.1 - [Pre Sep 24th build of 2.7 ](https://github.com/Lumince/singularity#confirmed-latest-builds)
 - ADB Enabled (Optional)
+- Metas domains blocked (See step 1 [here](https://github.com/Lumince/singularity/wiki/Private-Quest)) or internet access blocked via your router
 
 ## Install ADB
 ### Windows 10/11 (WinGet)
