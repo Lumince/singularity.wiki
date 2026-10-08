@@ -5,7 +5,7 @@
 3. Once you are in sideload mode, run this command `adb sideload name.zip` (name.zip being the name of your downloaded OTA zip)
 (You can get updates from a site. You can ask for that link in FreeXR)
 
-# Updates failing?
+# New In Box or sideloading failing? (x1.00)
 If you're headset is on v60 or below **(Or Open Box)**, you need to follow a few steps. \
 1. If your headset is below v60 (Quest 2), please unlock the bootloader before proceeding. https://quest1-unlock.skystate.ch
 2. There is a certain path you need to take to safely update your headset. If you are below v60, start by sideloading v60
