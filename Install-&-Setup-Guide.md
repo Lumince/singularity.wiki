@@ -13,7 +13,7 @@
   1. Follow https://brew.sh/ to install brew.
   2. In a terminal run: `brew install android-platform-tools`
 
-## Installation (Quest Only Method) (This might have issues)
+## Installation (Quest Only Method) (Not recommended)
 Note: This is riskier because we are granting the quest internet access before updates have been blocked
 1. In the quest web browser download the latest APK from [releases](https://github.com/Lumince/singularity/releases)
 2. IMMEDIATELY disconnect from wifi and forget the network.
