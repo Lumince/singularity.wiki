@@ -14,6 +14,10 @@ If you're headset is on v60 or below **(Or Open Box)**, you need to follow a few
 (You can get update zips from a site. You can ask for that link in FreeXR)
 5. From here, you will want to setup [Private Quest](https://github.com/Lumince/singularity/wiki/Private-Quest)
 
+# Private Quest failing?
+This requires at least v74 or above. I would make sure that if you are below v74, to reference the `New In Box` section above. \
+You will need to make sure you follow the `> v60 > v64 > v72 > v74` path. If you are above v60 but below v74, just sideload what firmware is next on the list.
+
 # Downgrading
 **You can't downgrade. If you attempt to, nothing happens.** \
 **It will fail at 47% with the output `x1.00` which just means it failed.** \
