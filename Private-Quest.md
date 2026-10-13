@@ -27,7 +27,7 @@ There are many ways you can do this. Either:
 # 3. Private Quest
 1. Install [Private Quest 1.4b](https://xdaforums.com/attachments/private_quest_1_4b-apk.6335637/)
 2. Make sure that the app has access to Bluetooth, Location and Finding Nearby Devices.
-3. Perform a Factory Reset on your headset, let it finish, then once it reboots, let it sit on the initial setup screen. *Do not continue the setup, as that will start attempting to update your headset to a non-vulnerable version.*
+3. Perform a Factory Reset on your headset, let it finish, then once it reboots, let it sit on the initial setup screen. **Do not continue the setup, as that will start attempting to update your headset to a non-vulnerable version.**
 4. Open Private Quest and let it scan for your headset. If you factory reset your headset, it should show up. If it does, connect to it
 If you've properly factory reset your headset, it should show up in the list here.
 5. Press on the 3 dots on the top right and click on settings
