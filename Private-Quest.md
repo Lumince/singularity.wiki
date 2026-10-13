@@ -27,13 +27,15 @@ There are many ways you can do this. Either:
 # 3. Private Quest
 1. Install [Private Quest 1.4b](https://xdaforums.com/attachments/private_quest_1_4b-apk.6335637/)
 2. Make sure that the app has access to Bluetooth, Location and Finding Nearby Devices.
-1. Open Private Quest and connect your headset (I've you've tried already and have failed, factory reset your headset and try this)
-2. Press on the 3 dots on the top right and click on settings
-3. Press `generate` and then press `set`
-4. Go back to the main page and press the `init` tab, press `Set DeviceKey`
-5. Take your token and paste it into the `Oculus AccessToken` and `Meta AccessToken`
-6. Take your userID and paste it into the 2 userID sections
-7. Press `Set Combined Token` and then Press `Skip NUX`
-8. After this, you will want to keep internet access blocked and follow the [Install-&-Setup-Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)
+3. Perform a Factory Reset on your headset, let it finish, then once it reboots, let it sit on the initial setup screen. *Do not continue the setup, as that will start attempting to update your headset to a non-vulnerable version.*
+4. Open Private Quest and let it scan for your headset. If you factory reset your headset, it should show up. If it does, connect to it
+If you've properly factory reset your headset, it should show up in the list here.
+5. Press on the 3 dots on the top right and click on settings
+6. Press `generate` and then press `set`
+7. Go back to the main page and press the `init` tab, press `Set DeviceKey`
+8. Take your token and paste it into the `Oculus AccessToken` and `Meta AccessToken`
+9. Take your userID and paste it into the 2 userID sections
+10. Press `Set Combined Token` and then Press `Skip NUX`
+11. After this, you will want to keep internet access blocked and follow the [Install-&-Setup-Guide](https://github.com/Lumince/singularity/wiki/Install-&-Setup-Guide)
 
 Info pulled from Discord, [FreeXR Github](https://github.com/FreeXR/freexr-guides), and my brain.
