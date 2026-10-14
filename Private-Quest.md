@@ -17,7 +17,7 @@ There are many ways you can do this. Either:
 1. Install [Apktool-M](https://github.com/Maximoff/Apktool-M-updates/releases/)
 2. Download the latest [Meta Horizon](https://www.apkmirror.com/apk/facebook-technologies-llc/oculus-2/) apk
 3. Open Apktool-M > Tap apk > Embed Documents Provider > Install the patched APK > Login to the app
-4. Install this [Files](https://play.google.com/store/apps/details?id=com.marc.files) app from the play store
+4. Install this [Files](https://play.google.com/store/apps/details?id=com.marc.files) app from the play store and open it.
 5. Tap on `Meta Horizon` on the bottom left > Go to /data/databases/ > Copy the `prefs_db` file to an easily accessible location on your phone
 6. Open it with an SQL Editor of your choice, look for `MetaProfileGenericAuthMap` and copy the token and userID values
 
