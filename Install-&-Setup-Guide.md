@@ -27,7 +27,7 @@ Note: This is riskier because we are granting the quest internet access before u
 3. Install Singularity with the following command ```adb install -g Singularity.apk```
 
 ## Setup
-1. Open Singularity (Do NOT enable `Root on Boot` for your first root)
+1. Open Singularity
 2. Setup Wireless ADB (Follow the guide that pops up)
 3. Before rooting, I recommend turning on the internet kill switch (along with `enable on boot` for it) in AIO Tweaks
 4. Press Root Now (If it stops and Root Now is no longer greyed out, press it again)
