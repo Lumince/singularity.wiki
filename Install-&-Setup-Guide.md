@@ -26,15 +26,16 @@ Note: This is riskier because we are granting the quest internet access before u
 2. Connect your Quest to your computer with ADB enabled.
 3. Install Singularity with the following command ```adb install -g Singularity.apk```
 
-
 ## Setup
 1. Open Singularity (Do NOT enable `Root on Boot` for your first root)
 2. Setup Wireless ADB (Follow the guide that pops up)
 3. Before rooting, I recommend turning on the internet kill switch (along with `enable on boot` for it) in AIO Tweaks
 4. Press Root Now (If it stops and Root Now is no longer greyed out, press it again)
 5. Once you gain root, it will soft reboot. Don't try to root again.
-6. Check If an app called Singularity-Magisk is in Unknown Sources
-7. If it is, open it and it should grant Singularity root (Close and Open Singularity again for this to update)
+6. Check If an app called Singularity-Magisk is in Unknown Sources. If it is, open it and grant Singularity root in the Super User tab and close/reopen Singularity
+### If unknown sources is empty, you will need to launch singularity and magisk with adb shell (PC required)
+* Launch Singularity: `adb shell am start -n com.lumi.singularity/com.lumi.singularity.ui.activities.MainActivity`
+* Launch SL-Magisk: `adb shell am start -n com.singularity.magisk/com.topjohnwu.magisk.ui.MainActivity`
 
 ## Quest 1 Setup (App needs fixed for Quest 1)
 1. Start adb as root with ```adb root``` \
