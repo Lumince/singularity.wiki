@@ -43,7 +43,7 @@ Note: This is riskier because we are granting the quest internet access before u
 ```fastboot oem set-appended-cmdline androidboot.adb.rootable=1``` \
 ```fastboot oem set-enable-adb-on-retail 1```
 2. Open Singularity and it will go to a setup screen.
-3. In your root shell, run this command \
+3. Run these commands on your PC in a cmd (You need adb installed)
 ```adb root``` \
 ```adb shell sh /storage/emulated/0/Android/data/com.lumi.singularity/files/start_root_helper.sh```
 4. Press `Check` to give the app root access
