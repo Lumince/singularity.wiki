@@ -42,9 +42,10 @@ Note: This is riskier because we are granting the quest internet access before u
 (If you don't have adb root active, boot to your bootloader and run the following commands) \
 ```fastboot oem set-appended-cmdline androidboot.adb.rootable=1``` \
 ```fastboot oem set-enable-adb-on-retail 1```
-2. Open Singularity and it will go to a setup screen.
-3. In your root shell, run this command \
+2. In your root shell, run this command \
+```adb root``` \
 ```adb shell sh /storage/emulated/0/Android/data/com.lumi.singularity/files/start_root_helper.sh```
+3. Open Singularity and it will go to a setup screen.
 4. Press `Check` to give the app root access
 5. Press `Patch boot.img` and wait (it will auto flash and reboot)
 6. Open Singularity-Magisk and grant Singularity root access <3
